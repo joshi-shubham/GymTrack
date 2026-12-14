@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260">
+<defs>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#161719"/><stop offset=".12" stop-color="#737578"/><stop offset=".17" stop-color="#343537"/><stop offset=".38" stop-color="#191a1c"/><stop offset=".8" stop-color="#08090a"/><stop offset="1" stop-color="#65301c"/></linearGradient>
+<linearGradient id="face" x2=".7" y2="1"><stop stop-color="#48494b"/><stop offset=".6" stop-color="#202124"/><stop offset="1" stop-color="#0b0c0e"/></linearGradient>
+<pattern id="grip" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0L6 6M6 0L0 6" stroke="#999" stroke-width=".6"/></pattern>
+<pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle r="1.3" fill="#ff7833"/></pattern>
+<g id="plate"><path d="M0-80H28A48 80 0 0 1 28 80H0Z" fill="url(#metal)" stroke="#555"/><ellipse rx="48" ry="80" fill="url(#face)" stroke="#777"/><ellipse rx="39" ry="68" fill="#151618" stroke="#070708" stroke-width="3"/><ellipse rx="34" ry="61" fill="url(#face)" stroke="#555"/><ellipse rx="16" ry="27" fill="url(#metal)" stroke="#888"/><ellipse rx="10" ry="18" fill="#090a0a"/></g>
+</defs>
+<path fill="url(#dots)" d="M0 260L200 0H500V260" opacity=".35"/>
+<path fill="#ff682b" d="M95 260L295 0H445L245 260ZM260 260L460 0H487L287 260Z"/>
+<g transform="translate(265 130) rotate(-20)">
+<use href="#plate" x="126"/><use href="#plate" x="94"/><use href="#plate" x="62"/>
+<path fill="url(#metal)" stroke="#999" d="M-95-14H62V14H-95Z"/><path fill="url(#grip)" d="M-70-13H47V13H-70Z"/>
+<use href="#plate" x="-92"/><use href="#plate" x="-124"/><use href="#plate" x="-156"/>
+<ellipse cx="-156" rx="35" ry="62" fill="none" stroke="#ff7539" stroke-width="3"/>
+</g></svg>

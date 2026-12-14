@@ -1,0 +1,46 @@
+{
+  "name": "gym-track",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "dev:cloudflare": "npm run build && wrangler pages dev --ip 127.0.0.1 --port 8788",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name gym-track",
+    "lint": "eslint .",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261211.1",
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.66.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.3",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.76.0",
+    "vite": "^6.3.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "wrangler": "^4.0.0"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "15.0.5"
+    }
+  }
+}

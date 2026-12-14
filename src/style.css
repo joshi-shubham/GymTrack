@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@theme {
+  --color-primary: #ff783f;
+  --color-muted: #acafb7;
+  --color-panel: #1b1c20;
+}
+body {
+  background: #101113;
+  color: #fafafa;
+  font-family: "Inter Variable", sans-serif;
+}
+.wrap {
+  width: min(960px, 92%);
+  margin: auto;
+}
+.hero {
+  background: linear-gradient(110deg, #242529, #18191c 65%, #422418);
+}
+.label {
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+.headline {
+  font:
+    700 clamp(2rem, 6vw, 4rem)/1 "Barlow Condensed",
+    sans-serif;
+  text-transform: uppercase;
+  margin: 12px 0 28px;
+}
+.hero img {
+  max-width: 49%;
+  object-fit: cover;
+  mask-image: linear-gradient(90deg, transparent, #000 25%);
+}
+@media (max-width: 720px) {
+  .hero img {
+    height: 65%;
+    max-width: 45%;
+    object-fit: contain;
+    object-position: right top;
+  }
+  .headline {
+    max-width: 55%;
+    margin-bottom: 18px;
+  }
+  .hero {
+    padding: 16px;
+  }
+}
+@media (max-width: 380px) {
+  .hero img {
+    top: 12%;
+  }
+  .label {
+    font-size: 10px;
+  }
+}
